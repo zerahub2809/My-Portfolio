@@ -1,0 +1,18 @@
+
+# Dependencies
+node_modules/
+
+# Next.js generated files
+.next/
+out/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local screenshot files
+.hemjay-screenshot-profile/
+
+# Logs
+*.log
